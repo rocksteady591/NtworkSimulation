@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NtworkSimulation/NtworkSimulation.vcxproj" Id="971d8b8d-fb19-4336-b527-57da370dd69b" />
+</Solution>
